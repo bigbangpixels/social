@@ -121,7 +121,10 @@
    "tiktok/20261128-beanie-ratamacue/03-c093b066.jpg",
    "tiktok/20261128-beanie-ratamacue/04-1cd30092.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7713271563050682390",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-11-28T17:15:51+00:00"
  },
  {
   "id": "20261129-beanie-resign",
