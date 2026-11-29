@@ -139,7 +139,10 @@
    "tiktok/20261129-beanie-resign/03-d5271f40.jpg",
    "tiktok/20261129-beanie-resign/04-b9bd2ae3.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7713655035682392086",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-11-29T18:01:07+00:00"
  },
  {
   "id": "20261130-beanie-calculating",
