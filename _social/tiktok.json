@@ -157,7 +157,10 @@
    "tiktok/20261130-beanie-calculating/03-f43e9bb9.jpg",
    "tiktok/20261130-beanie-calculating/04-ffa5945a.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7714022009906743318",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-11-30T17:45:44+00:00"
  },
  {
   "id": "20261201-beanie-silence-is-overrated",
