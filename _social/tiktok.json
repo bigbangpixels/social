@@ -175,7 +175,10 @@
    "tiktok/20261201-beanie-silence-is-overrated/03-db76c426.jpg",
    "tiktok/20261201-beanie-silence-is-overrated/04-c6809c40.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7714397285425088534",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-01T18:01:31+00:00"
  },
  {
   "id": "20261202-beanie-bullet-proof",
