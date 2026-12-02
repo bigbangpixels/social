@@ -193,7 +193,10 @@
    "tiktok/20261202-beanie-bullet-proof/03-f666381e.jpg",
    "tiktok/20261202-beanie-bullet-proof/04-c66b7526.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7714764217387255830",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-02T17:45:44+00:00"
  },
  {
   "id": "20261203-beanie-kiss-my-rook",
