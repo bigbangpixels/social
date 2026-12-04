@@ -230,7 +230,10 @@
    "tiktok/20261204-desk-mat-onna-musha/04-d5dfdc8a.jpg",
    "tiktok/20261204-desk-mat-onna-musha/05-6d696c91.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7715506443235117078",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-04T17:45:50+00:00"
  },
  {
   "id": "20261205-dad-hat-nana",
