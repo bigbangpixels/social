@@ -249,7 +249,10 @@
    "tiktok/20261205-dad-hat-nana/04-c835882f.jpg",
    "tiktok/20261205-dad-hat-nana/05-2b1ce5dc.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7715877477880727574",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-05T17:45:43+00:00"
  },
  {
   "id": "20261206-dad-hat-mama",
