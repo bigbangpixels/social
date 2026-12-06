@@ -268,7 +268,10 @@
    "tiktok/20261206-dad-hat-mama/04-8ee68215.jpg",
    "tiktok/20261206-dad-hat-mama/05-836c92a6.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7716240878717437974",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-06T17:15:49+00:00"
  },
  {
   "id": "20261207-dad-hat-dog-mom",
