@@ -306,7 +306,10 @@
    "tiktok/20261208-dad-hat-team-bride/04-a3498128.jpg",
    "tiktok/20261208-dad-hat-team-bride/05-cf02871e.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7716994864776366083",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-08T18:01:22+00:00"
  },
  {
   "id": "20261209-beanie-roll-model",
