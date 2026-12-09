@@ -324,7 +324,10 @@
    "tiktok/20261209-beanie-roll-model/03-1f247185.jpg",
    "tiktok/20261209-beanie-roll-model/04-48680d79.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7717354144289867779",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-09T17:15:54+00:00"
  },
  {
   "id": "20261210-beanie-1-e-a",
