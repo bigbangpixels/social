@@ -342,7 +342,10 @@
    "tiktok/20261210-beanie-1-e-a/03-c70fa8df.jpg",
    "tiktok/20261210-beanie-1-e-a/04-c178c7ea.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7717732954813859862",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-10T17:45:55+00:00"
  },
  {
   "id": "20261211-beanie-eadg",
