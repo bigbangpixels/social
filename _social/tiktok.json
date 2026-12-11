@@ -360,7 +360,10 @@
    "tiktok/20261211-beanie-eadg/03-6137a1cb.jpg",
    "tiktok/20261211-beanie-eadg/04-72ff6ad5.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7718108121616566294",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-11T18:01:28+00:00"
  },
  {
   "id": "20261212-beanie-conservatory-survivor",
