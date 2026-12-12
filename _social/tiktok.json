@@ -377,7 +377,10 @@
    "tiktok/20261212-beanie-conservatory-survivor/02-28041700.jpg",
    "tiktok/20261212-beanie-conservatory-survivor/03-13c9e148.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7718478076254488598",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-12T17:58:50+00:00"
  },
  {
   "id": "20261213-beanie-endgame-cult",
