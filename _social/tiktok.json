@@ -394,7 +394,10 @@
    "tiktok/20261213-beanie-endgame-cult/02-a54f562e.jpg",
    "tiktok/20261213-beanie-endgame-cult/03-4ee113d8.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7718850301339502614",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-13T18:01:30+00:00"
  },
  {
   "id": "20261214-dad-hat-promoted-to-grandpa",
