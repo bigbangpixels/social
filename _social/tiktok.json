@@ -413,7 +413,10 @@
    "tiktok/20261214-dad-hat-promoted-to-grandpa/04-328c3954.jpg",
    "tiktok/20261214-dad-hat-promoted-to-grandpa/05-fbc00902.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7719217313890699286",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-14T17:45:55+00:00"
  },
  {
   "id": "20261215-beanie-queen-of-the-undertone",
