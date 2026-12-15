@@ -431,7 +431,10 @@
    "tiktok/20261215-beanie-queen-of-the-undertone/03-e92a1449.jpg",
    "tiktok/20261215-beanie-queen-of-the-undertone/04-5631814a.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7719584645993744406",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-15T17:31:10+00:00"
  },
  {
   "id": "20261216-beanie-240-bpm",
