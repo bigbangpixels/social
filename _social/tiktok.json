@@ -467,7 +467,10 @@
    "tiktok/20261217-beanie-mate-me-if-you-can/03-e48f62f6.jpg",
    "tiktok/20261217-beanie-mate-me-if-you-can/04-8da0b2ed.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7720326923834050563",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-17T17:31:33+00:00"
  },
  {
   "id": "20261218-tee-mom-says-no-auntie-says-yes",
