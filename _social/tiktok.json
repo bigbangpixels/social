@@ -485,7 +485,10 @@
    "tiktok/20261218-tee-mom-says-no-auntie-says-yes/03-2a34aed6.jpg",
    "tiktok/20261218-tee-mom-says-no-auntie-says-yes/04-db4be6d0.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7720701676079859734",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-18T17:45:58+00:00"
  },
  {
   "id": "20261219-tee-cool-uncles-club",
