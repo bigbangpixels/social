@@ -521,7 +521,10 @@
    "tiktok/20261220-tee-ask-your-uncle/03-d79a3aae.jpg",
    "tiktok/20261220-tee-ask-your-uncle/04-6a239970.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7721436112216049686",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-20T17:15:51+00:00"
  },
  {
   "id": "20261221-tee-uncle",
