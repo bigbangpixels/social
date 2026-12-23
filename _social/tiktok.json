@@ -574,7 +574,10 @@
    "tiktok/20261223-beanie-born-a-pawn/02-677dc68e.jpg",
    "tiktok/20261223-beanie-born-a-pawn/03-0d65354b.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7722549124872226838",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-23T17:16:31+00:00"
  },
  {
   "id": "20261224-tote-geisha-playing-bass",
