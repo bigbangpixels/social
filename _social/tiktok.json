@@ -591,7 +591,10 @@
    "tiktok/20261224-tote-geisha-playing-bass/02-77e0d1bc.jpg",
    "tiktok/20261224-tote-geisha-playing-bass/03-76664bc6.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7722924470398650390",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-24T17:31:21+00:00"
  },
  {
   "id": "20261225-beanie-o-o-o",
