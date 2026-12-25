@@ -609,7 +609,10 @@
    "tiktok/20261225-beanie-o-o-o/03-0aa8d4ea.jpg",
    "tiktok/20261225-beanie-o-o-o/04-c66b5e30.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7723291505435691011",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-25T17:15:57+00:00"
  },
  {
   "id": "20261226-beanie-son-of-a-beat",
