@@ -627,7 +627,10 @@
    "tiktok/20261226-beanie-son-of-a-beat/03-b783fa6f.jpg",
    "tiktok/20261226-beanie-son-of-a-beat/04-45ca645c.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7723670308682713110",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-26T17:46:01+00:00"
  },
  {
   "id": "20261227-beanie-mating-season",
