@@ -644,7 +644,10 @@
    "tiktok/20261227-beanie-mating-season/02-43eedca1.jpg",
    "tiktok/20261227-beanie-mating-season/03-e83f48eb.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7724045371630094358",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-27T18:01:35+00:00"
  },
  {
   "id": "20261228-beanie-bad-tempered",
