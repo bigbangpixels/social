@@ -662,7 +662,10 @@
    "tiktok/20261228-beanie-bad-tempered/03-e14026d1.jpg",
    "tiktok/20261228-beanie-bad-tempered/04-4860c75a.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7724408819387729942",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-28T17:31:18+00:00"
  },
  {
   "id": "20261229-dad-hat-maid-of-honor",
