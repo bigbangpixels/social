@@ -681,7 +681,10 @@
    "tiktok/20261229-dad-hat-maid-of-honor/04-8ac84b48.jpg",
    "tiktok/20261229-dad-hat-maid-of-honor/05-141c3278.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7724775957038499862",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-29T17:16:02+00:00"
  },
  {
   "id": "20261230-beanie-bass-before-boys",
