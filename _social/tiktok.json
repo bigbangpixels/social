@@ -698,7 +698,10 @@
    "tiktok/20261230-beanie-bass-before-boys/02-8b188f7e.jpg",
    "tiktok/20261230-beanie-bass-before-boys/03-cd3bc44a.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7725154702714849302",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-30T17:46:03+00:00"
  },
  {
   "id": "20261231-beanie-rlrr-lrll",
