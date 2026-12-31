@@ -716,7 +716,10 @@
    "tiktok/20261231-beanie-rlrr-lrll/03-476bea36.jpg",
    "tiktok/20261231-beanie-rlrr-lrll/04-cfc1a9a1.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7725525773544818710",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2026-12-31T17:46:09+00:00"
  },
  {
   "id": "20270101-beanie-bass-clef",
