@@ -733,7 +733,10 @@
    "tiktok/20270101-beanie-bass-clef/02-114b6989.jpg",
    "tiktok/20270101-beanie-bass-clef/03-5ef98d0d.jpg"
   ],
-  "status": "queued"
+  "status": "sent",
+  "publish_id": "p_inbox_url~v2.7725889176767662102",
+  "tiktok_status": "SEND_TO_USER_INBOX",
+  "sent_at": "2027-01-01T17:15:59+00:00"
  },
  {
   "id": "20270102-beanie-ghost-notes",
